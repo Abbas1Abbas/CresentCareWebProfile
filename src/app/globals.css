@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  /* Colors */
+  --color-background: #ffffff;
+  --color-foreground: #111111;
+  --color-primary: #f13131;
+  --color-secondary: #314bf1;
+  --color-purple: #be31f1;
+  --color-light-gray: #eeeeee;
+  --color-dark-gray: #a6a6a6;
+  /* Font Family */
+  --font-poppins: var(--font-poppins);
+  /* Headings */
+  --font-size-heading: 2.4rem;
+  --line-height-heading: 2.9rem;
+  /* Subheadings */
+  --font-size-subheading: 1.6rem;
+  --line-height-subheading: 2rem;
+  /* Paragraph */
+  --font-size-paragraph: 1.2rem;
+  --line-height-paragraph: 1.6rem;
+  /* Button */
+  --font-size-button: 1rem;
+  --padding-button: 0.7rem 1.6rem;
+  --line-height-button: 1.4rem;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-poppins);
+}
