@@ -1,0 +1,129 @@
+.sideBarDiv{
+    width: 465px;
+    height: auto;
+    min-height: 100vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-width: 0;
+    background-color: var(--primary-color);
+    position: absolute !important;
+    scroll-behavior: smooth;
+    z-index: 99999;
+    top: 0px;
+    left: 0px;
+}
+
+.sideBarDiv::-webkit-scrollbar{
+    display: none;
+}
+
+.notActiveSideBar{
+    top: 0px;
+    left: -465px;
+    transition: 0.3s all ease;
+}
+
+.activeSideBar{
+    top: 0px;
+    left: 0px;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s all ease;
+}
+
+.searchDiv{
+    width: 100%;
+    border-bottom: 1px solid var(--secondary-color);
+    height: 66px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5% 20px;
+}
+
+.searchDiv > div:nth-child(1){
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 0.4rem;
+}
+
+.searchDiv div:nth-child(2) span{
+    cursor: pointer;
+}
+
+.childDiv{
+    margin-left: 10px;
+}
+
+.linkDivRgt, .linkDivLft{
+    height: auto;
+    min-height: calc((100vh - 66px) / 2);
+}
+
+.linkDivRgt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+.linkDivRgt a{
+    padding: 10px 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+    width: 100%;
+    text-align: left;
+    text-decoration: none;
+}
+
+.normalChrevon{
+    rotate: 0deg;
+    cursor: pointer;
+}
+.activeChrevon{
+    rotate: 90deg;
+    cursor: pointer;
+}
+
+.accordionMainWrapper{
+    width: 100%;
+    padding: 13px 20px;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.accordionMainWrapper a{
+    flex: 1;
+}
+
+.accordionMainWrapper *{
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+
+.childDiv{
+    overflow: hidden;
+}
+
+@media only screen and (max-width: 780px) {
+    .sideBarDiv{
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        width: 100%;
+    }
+    .notActiveSideBar{
+        left: -100%;
+    }
+}

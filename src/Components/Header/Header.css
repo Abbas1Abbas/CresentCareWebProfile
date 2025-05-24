@@ -1,0 +1,293 @@
+.headerMain{
+    width: 100%;
+    height: auto;
+    display: flex;
+    margin: 0% auto;
+    flex-direction: column;
+}
+
+.mainStickyHeader{
+    flex-direction: row;
+    justify-content: space-between;
+    display: flex;
+    padding: 20px;
+    background-color: var(--primary-color);
+}
+
+.mainStickyHeader>div:not(.logoDiv){
+    width: 35%;
+}
+
+.mainStickyHeader>div:nth-child(1){
+    justify-content: flex-start;
+}
+
+.mainStickyHeader>div:nth-child(3){
+    justify-content: flex-end;
+    display: flex;
+}
+.logoDiv{
+    width: 30%;
+}
+
+.headerMain *{
+    border: none;
+    outline: none;
+}
+
+.headerMain .topHeaderDiv{
+    width: 100%;
+    text-align: center;
+    padding: 7px 0px;
+    font-size: var(--standard-para);
+    background-color: var(--whitish-color);
+    font-weight: 400;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-bottom: 1px solid var(--secondary-color);
+}
+.headerMain .topHeaderDiv span:nth-child(2){
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+    width: 25px;
+    height: 25px;
+}
+.headerMain .topHeaderDiv span > img{
+    width: 14px;
+    height: 14px;
+}
+
+.headerMain .mainHeaderDiv{
+    padding: 20px 20px;
+    width: 100%;
+    max-width: 1910px;
+    margin: 0% auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.headerMain .mainHeaderDiv > div:not(.logoDiv){
+    width: 35%;
+    display: flex;
+    align-items: center;
+}
+
+.mainHeaderLft{
+    justify-content: flex-start;
+}
+.mainHeaderLft > div{
+    gap: 1rem;
+    display: flex;
+}
+.MenuBarImg{
+    display: none;
+}
+.mainHeaderLft > div *{
+    color: var(--secondary-color);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.mainHeaderRgt{
+    justify-content: flex-end;
+    gap: 1.2rem;
+}
+
+.mainHeaderRgt a{
+    text-decoration: none;
+}
+
+.logoDiv{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mainBottomOverLayWrapper{
+    width: 100%;
+    height: 300px;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    background-color: var(--primary-color);
+    position: absolute;
+    top: 150px;
+}
+
+.bottomHeaderMain{
+    padding: 10px 0px;
+    width: 100%;
+    display: flex;
+    padding-bottom: 15px;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.bottomHeaderMain > *{
+    text-decoration: none;
+    color: var(--secondary-color);
+    position: relative;
+}
+
+
+.bottomHeaderMain > *::after{
+    width: 0%;
+    right: 0px;
+    transition: 0.5s all ease;
+    height: 2px;
+    content: '';
+    bottom: -5px;
+    position: absolute;
+    background-color: var(--secondary-color);
+}
+
+.bottomHeaderMain > *:hover::after{
+    width: 100%;
+    transition: 0.5s all ease;
+}
+
+.mainOverLayBottom{
+    width: 999px;
+    height: 290px;
+    margin: 0% auto;
+    z-index: 9999;
+    max-width: 1024px;
+    display: flex;
+    overflow: hidden;
+}
+
+.mainOverLayBottom *{
+    transition: 0.5s all ease;
+}
+
+.mainOverLayBottom > div:nth-child(1){ width: 35%; }
+.mainOverLayBottom > div:nth-child(2){ width: 65%; }
+
+.mainOverLayBottom > div:nth-child(1){
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    font-size: 1rem;
+    gap: 0.3rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    justify-content: center;
+}
+
+.mainOverLayBottom > div:nth-child(1) > *{
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+    color: var(--secondary-color);
+}
+.mainOverLayBottom > div:nth-child(1) > *:hover::after{
+    width: 20%;
+}
+.mainOverLayBottom > div:nth-child(1) > *::after{
+    width: 0%;
+    left: 0%;
+    transition: 0.5s all ease;
+    height: 2px;
+    content: '';
+    bottom: 1px;
+    position: absolute;
+    background-color: var(--secondary-color);
+}
+
+.mainOverLayBottom > div:nth-child(2){
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+}
+
+.mainOverLayBottom > div:nth-child(2) > a{
+    overflow: hidden;
+    width: auto;
+    height: auto;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+}
+.mainOverLayBottom > div:nth-child(2) > a > img{
+    width: 100%;
+    height: auto;
+}
+.mainOverLayBottom > div:nth-child(2) > a > div{
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+
+.cartItem{
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-left: 3px;
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+@media only screen and (max-width: 1024px) {
+    .bottomHeaderMain, .mainBottomOverLayWrapper{
+        display: none;
+    }
+    .mainHeaderLft > div{
+        display: none;
+    }
+    .MenuBarImg{
+        display: flex;
+        cursor: pointer;
+    }
+    .mainHeaderLft{
+        width: 20%;
+    }
+    .mainHeaderRgt{
+        width: 30%;
+    }
+    .logoDiv{
+        width: 50%;
+    }
+}
+
+@media only screen and (max-width: 720px) {
+    .mainHeaderRgt > a:nth-child(2){
+        display: none;
+    }
+    .headerMain .topHeaderDiv{
+        display: flex;
+        padding: 7px 20px;
+        justify-content: space-between;
+    }
+    .headerMain .topHeaderDiv span:nth-child(1){
+        width: 85%;
+        text-align: left;
+    }
+    .headerMain .topHeaderDiv span:nth-child(2){
+        position: relative;
+        top: 0px;
+        right: 0px;
+        width: 15%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: 100%;
+    }
+    .headerMain .topHeaderDiv span{
+        position: relative;
+    }
+}

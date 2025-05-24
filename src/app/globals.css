@@ -1,33 +1,34 @@
-@import "tailwindcss";
+:root{
+    --primary-color: #ffffff;
+    --secondary-color: #111111;
+    --whitish-color: #f9f9f9;
+    --standard-para: 0.9rem;
+    --standard-subHdg: 1.5rem;
+    --standard-hdg: 1.8rem;
+    --font-poppins: "Poppins", sans-serif;
+}
 
-:root {
-  /* Colors */
-  --color-background: #ffffff;
-  --color-foreground: #111111;
-  --color-primary: #f13131;
-  --color-secondary: #314bf1;
-  --color-purple: #be31f1;
-  --color-light-gray: #eeeeee;
-  --color-dark-gray: #a6a6a6;
-  /* Font Family */
-  --font-poppins: var(--font-poppins);
-  /* Headings */
-  --font-size-heading: 2.4rem;
-  --line-height-heading: 2.9rem;
-  /* Subheadings */
-  --font-size-subheading: 1.6rem;
-  --line-height-subheading: 2rem;
-  /* Paragraph */
-  --font-size-paragraph: 1.2rem;
-  --line-height-paragraph: 1.6rem;
-  /* Button */
-  --font-size-button: 1rem;
-  --padding-button: 0.7rem 1.6rem;
-  --line-height-button: 1.4rem;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 16px;
 }
 
 body {
-  background: var(--color-background);
-  color: var(--color-foreground);
-  font-family: var(--font-poppins);
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    
+    position: relative;
+
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-family: var(--font-poppins);
+    font-size: 1rem;
+    
+    overflow-x: hidden;
 }
