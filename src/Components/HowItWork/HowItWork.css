@@ -1,0 +1,112 @@
+.mainHowItWorkDiv{
+    width: 90%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0% auto;
+    max-width: 1500px;
+    padding: 40px 0px;
+    margin-bottom: 40px;
+    flex-direction: column;
+}
+
+.hdgDivDownload{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.55rem;
+    line-height: 1.9rem;
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+    font-weight: 600;
+    text-align: center;
+}
+.hdgDivDownload>div:nth-child(2){
+    font-size: 1.45rem;
+    margin-top: -4px;
+}
+
+.gridSystemDownload{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.gridSystemDownload > div{
+    height: 200px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: calc(100%/3);
+}
+
+.gridSystemDownload > div:not(:first-child)::after{
+    width: 210px;
+    content: '';
+    height: 1%;
+    border-top: 3px dotted var(--primary-color);
+    left: -125px;
+    top: 39%;
+    position: absolute;
+}
+
+.gridBoxDownloadIconDiv{
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: var(--linear-bg);
+}
+.titleGridDiv{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    width: 100%;
+    margin-top: 15px;
+    font-weight: 500;
+    line-height: var(--subHdg-lineheight);
+    font-size: var(--subHdg-size);
+}
+
+@media only screen and (max-width:1045px) {
+    .gridSystemDownload > div:not(:first-child)::after{
+        width: 150px;
+        left: -43%;
+        transform: translate(-0%, -50%);
+    }
+}
+
+@media only screen and (max-width:850px) {
+    .gridSystemDownload > div:not(:first-child)::after{
+        width: 0px;
+    }
+    .titleGridDiv{
+        font-size: var(--paragh-size);
+    }
+}
+@media only screen and (max-width:720px) {
+    .gridSystemDownload{
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+    .gridSystemDownload>div{
+        width: 100%;
+    }
+    .gridBoxDownloadIconDiv{
+        width: 100%;
+        height: 150px;
+    }
+    .gridBoxDownloadIconDiv>img{
+        width: 80px;
+        height: auto;
+    }
+}

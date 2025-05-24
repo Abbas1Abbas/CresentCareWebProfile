@@ -1,0 +1,55 @@
+.ourClientDiv{
+    margin-top: 60px;
+}
+
+.ourClientSlider{
+    width: 100%;
+    margin: 0% auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: scroll;
+    padding: 10px 5%;
+    scrollbar-width: none;
+    white-space: nowrap;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.ourClientSlider::-webkit-scrollbar {
+    display: none;
+}
+
+.ourClientBox{
+    width: calc(100% / 3.5);
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ourClientHdg{
+    width: 100%;
+    padding-left: 5%;
+    margin-top: 50px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: var(--hdg-size);
+    font-weight: 600;
+    line-height: var(--hdg-size-lineheight);
+}
+
+@media only screen and (max-width: 992px) {
+    .ourClientBox{
+        width: calc(100% / 2.5);
+    }
+}
+@media only screen and (max-width: 720px) {
+    .ourClientBox{
+        width: 100%;
+    }
+}

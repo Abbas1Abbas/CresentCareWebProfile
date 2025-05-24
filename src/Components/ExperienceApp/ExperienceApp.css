@@ -1,0 +1,128 @@
+.ExperienceAppDiv{
+    width: 95%;
+    max-width: 85%;
+    height: auto;
+    margin: 0px auto;
+    margin-top: 0px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 0px;
+    border-radius: 10px;
+    /* background-color: var(--secondary-color); */
+    /* background-color: var(--foreground); */
+    background-color: var(--primary-color);
+    box-shadow: 0 7px 12px rgba(0, 0, 0, 0.3);
+    color: var(--background);
+    justify-content: center;
+}
+
+.ExperienceAppDiv > div{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.experienceHdg{
+    font-size: var(--hdg-size);
+    line-height: var(--hdg-size-lineheight);
+    font-weight: 600;
+    color: var(--background);
+    margin-bottom: 13px;
+    /* color: var(--secondary-color); */
+}
+
+.experiencePara{
+    font-size: var(--paragh-size);
+    line-height: var(--paragh-size-lineheight);
+    font-weight: 400;
+}
+
+.ExperienceAppDiv > div > img{
+    width: 100%;
+    cursor: pointer;
+    border-radius: 15px 15px 30px 30px;
+    height: auto;
+}
+
+.btnDiv{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btnDiv > button{
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    font-family: var(--font-poppins);
+    font-size: var(--btn-size);
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.btnDiv > button:nth-child(1), .btnDiv > button:nth-child(2):hover{
+    font-weight: 600;
+    border: 2px solid transparent;
+    color: var(--primary-color);
+    background-color: var(--background);
+    transition: background-color 0.3s ease;
+}
+
+.btnDiv > button:nth-child(2), .btnDiv > button:nth-child(1):hover{
+    font-weight: 500;
+    color: var(--background);
+    background-color: transparent;
+    border: 2px solid var(--background);
+    transition: background-color 0.3s ease;
+}
+
+.ExperienceAppDiv > div:nth-child(1){
+    align-items: left;
+    padding-left: 5%;
+}
+
+.ExperienceAppDiv > div:nth-child(2){
+    align-items: center;
+}
+
+@media only screen and (max-width: 992px) {
+    .ExperienceAppDiv{
+        padding: 40px 0px;
+        margin-top: 40px;
+        flex-direction: column-reverse;
+    }
+    .ExperienceAppDiv > div:first-child{
+        padding-left: 0%;
+    }
+    .ExperienceAppDiv > div>img{
+        width: 100%;
+        height: auto;
+    }
+    .ExperienceAppDiv > div{
+        text-align: center;
+        justify-content: center;
+        width: 100%;
+    }
+    .btnDiv{
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .ExperienceAppDiv > div:first-child {
+        padding-left: 0%;
+        padding: 0% 3%;
+    }
+    .btnDiv > button{
+        padding: 10px 15px;
+    }
+}

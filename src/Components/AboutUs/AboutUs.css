@@ -1,0 +1,100 @@
+.aboutUsSection{
+    width: 90%;
+    max-width: 1000px;
+    margin: 0% auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    margin-bottom: 200px;
+}
+
+.aboutUsSection > div{
+    width: 50%;
+    height: 100%;
+}
+
+.aboutUsSection > div:nth-child(2){
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.aboutUsSection > div:nth-child(2)::after{
+    position: absolute;
+    content: '';
+    width: 430px;
+    height: 430px;
+    border-radius: 50%;
+    opacity: 1;
+    background: var(--secondary-color);
+    transition: 0.15s all ease;
+}
+.aboutUsSection > div:nth-child(2):hover::after{
+    border-radius: 15%;
+    opacity: 0.92;
+    transition: 0.3s all ease;
+}
+.aboutUsSection > div:nth-child(2) > img{
+    border-radius: 30px;
+    width: 150px;
+    height: auto;
+    z-index: 1;
+    cursor: pointer;
+    rotate: 0deg;
+    transition: 0.4s all ease;
+}
+.aboutUsSection > div:nth-child(2):hover > img{
+    rotate: 15deg;
+    transition: 0.4s all ease;
+}
+
+.hdg{
+    width: 100%;
+    margin-bottom: 13px;
+    font-size: var(--hdg-size);
+    line-height: var(--hdg-size-lineheight);
+    color: var(--primary-color);
+    font-weight: 600;
+    text-align: left;
+}
+
+.aboutPara{
+    width: 100%;
+    text-align: left;
+    font-size: var(--paragh-size);
+    line-height: var(--paragh-size-lineheight);
+}
+
+.aboutPara > *{
+    text-decoration: underline;
+    font-size: var(--subHdg-size);
+    line-height: var(--subHdg-lineheight);
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+@media only screen and (max-width:992px) {
+    .aboutUsSection{
+        flex-direction: column-reverse;
+        max-width: auto;
+        width: 90%;
+        height: auto;
+        margin-top: 60px;
+        margin-bottom: 80px;
+    }
+    .aboutUsSection > div{
+        width: 100%;
+    }
+    .aboutUsSection > div:nth-child(1){
+        margin-top: 80px;
+    }
+    .aboutUsSection > div:nth-child(2):after {
+        width: 70vw;
+        height: 70vw;
+    }
+    .aboutUsSection > div:nth-child(2) > img {
+        width: 25vw;
+    }
+}

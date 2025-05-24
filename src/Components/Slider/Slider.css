@@ -1,0 +1,247 @@
+.mainSliderDiv{
+    width: 95%;
+    margin: 0px auto;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border-radius: 20px;
+    white-space: nowrap;
+    position: relative;
+    flex-wrap: nowrap;
+}
+.sliderCardDiv{
+    height: 240px;
+    padding: 10px 0px;
+    padding-left: 8%;
+    display: flex;
+    border-radius: 20px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--primary-color);
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.sliderCardDiv::before{
+    width: 5%;
+    height: 100%;
+    position: absolute;
+    content: "";
+    left: 0px;
+    z-index: 100;
+    top: 0px;
+    border-radius: 20px 0px 0px 20px;
+    background-color: var(--secondary-color);
+}
+
+.sliderCardTitleDiv{
+    font-weight: 600;
+    width: 100%;
+    height: auto;
+    user-select: none;
+    padding-right: 2%;
+    margin: 0% auto;
+    text-wrap: wrap;
+    color: var(--background);
+    line-height: var(--hdg-size-lineheight);
+    font-size: var(--hdg-size);
+}
+
+.sliderCardBtnMob{
+    display: none;
+    font-weight: 500;
+    color: var(--primary-color);
+    background-color: var(--background);
+    font-family: var(--font-poppins);
+    font-size: var(--btn-size);
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.sliderCardBtnDiv{
+    margin: 0% auto;
+    width: 29%;
+}
+
+.sliderCardBtn{
+    font-weight: 500;
+    color: var(--primary-color);
+    background-color: var(--background);
+    font-family: var(--font-poppins);
+    font-size: var(--btn-size);
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.imageSliderDiv{
+    height: 240px;
+    position: relative;
+    width: auto;
+    flex: 1;
+    user-select: none;
+}
+
+.imageSliderDiv > img{
+    height: 280px;
+    width: auto;
+    margin-right: 20px;
+    z-index: 99;
+    position: relative;
+    top: -40px;
+    margin-bottom: -30px;
+}
+
+.imageSliderDiv .circleSlider2{
+    width: 55%;
+    border-radius: 150px 20px 20px 50%;
+    height: 240px;
+    bottom: 0%;
+    right: 0%;
+    z-index: 1;
+    position: absolute;
+    background-color: var(--secondary-color);
+}
+
+.imageSliderDiv .circleSlider1{
+    z-index: 1;
+    width: 180px;
+    transform: translate(-50%, -50%);
+    border-radius: 150px;
+    left: 28%;
+    z-index: 2;
+    height: 180px;
+    top: 70%;
+    position: absolute;
+    background-color: var(--background);
+}
+
+.mainPagDiv{
+    width: 100%;
+    height: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.circlePag{
+    width: 15px;
+    height: 15px;
+    background: var(--secondary-color);
+    border-radius: 50%;
+    transition: 0.3s all ease;
+}
+
+.sliderMain{
+    width: 100%;
+    height: auto;
+    display: flex;
+    max-width: 85%;
+    margin: 0% auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.activePag{
+    height: 15px;
+    background: var(--primary-color);
+    border-radius: 20px;
+    width: 50px;
+    transition: 0.3s all ease;
+}
+
+.activeSlider{
+    transform: translateX(0%);
+    transition: transform 0.3s ease !important;
+    display: flex;
+}
+
+.hiddenSlider{
+    transition: transform 0.3s ease;
+    transform: translateX(-50%) !important;
+    display: none;
+}
+
+@media only screen and (max-width:1150px) {
+    .sliderCardBtnDiv{
+        display: none;
+    }
+    .sliderCardBtnMob{
+        display: flex;
+    }
+}
+
+@media only screen and (max-width: 750px) {
+    .sliderCardTitleDiv {
+        font-size: 1.7rem;
+        line-height: 2.1rem;
+        width: 90%;
+        margin: 0% auto;
+        margin-top: 5px;
+    }
+
+    .activeSlider > div:not(.sliderCardBtnDiv){
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .imageSliderDiv > img {
+        width: auto;
+        height: 250px;
+        top: 0px;
+        margin-right: 0px;
+    }
+
+    .activeSlider{
+        flex-direction: column-reverse;
+        height: auto;
+        padding: 35px 0px;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+    .imageSliderDiv{
+        margin-bottom: 50px;
+    }
+    .circleSlider1{
+        height: 110px !important;
+        width: 110px !important;
+        top: 38% !important;
+        rotate: 90deg;
+        left: 0% !important;
+        position: absolute;
+        border-radius: 50% 0% 0% 50% !important;
+    }
+}
+
+@media only screen and (max-width: 310px) {
+    .circleSlider1, .circleSlider2{
+        display: none !important;
+    }
+}

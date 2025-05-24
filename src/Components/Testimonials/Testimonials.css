@@ -1,0 +1,116 @@
+.testimonialMain{
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonialHdg{
+    width: 100%;
+    text-align: center;
+    font-size: var(--hdg-size);
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.testimonialSubHdg{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 5px;
+    font-size: 1.1rem;
+    line-height: 1rem;
+}
+
+.testimonialSlider{
+    max-width: 992px;
+    width: 85%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    gap: 20px;
+    margin: 0% auto;
+    overflow-y: scroll;
+}
+
+.testimonialSlider::-webkit-scrollbar{
+    display: none;
+}
+
+.testimonialSlider > div{
+    width: calc(100%/1.2);
+    flex: 0 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    height: auto;
+    padding: 30px 0px;
+    display: flex;
+    align-items: left;
+    height: 200px;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    background: var(--linear-bg);
+}
+
+.testimonialSlider > div img{
+    width: 60px;
+    height: auto;
+    border-radius: 36px;
+}
+
+.testimonialGiveDiv{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    width: 100%;
+    border-radius: 15px;
+    padding: 9px 5%;
+    gap: 10px;
+    color: var(--background);
+    background-color: transparent;
+    flex-direction: row;
+}
+.testimonialGiveDiv > div{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.testimonialGiveDiv > div > div{
+    line-height: 1.3rem;
+    font-size: 1rem;
+}
+.nameDiv{
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+.jobPostDiv{
+    font-size: 0.9rem;
+}
+
+.reviewDiv{
+    padding: 0% 3%;
+    text-wrap: wrap;
+    text-align: left;
+    width: 100%;
+    margin-top: 4px;
+    color: var(--background);
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+@media only screen and (max-width: 490px) {
+    .testimonialSlider > div{
+        width: 90%;
+    }
+    .testimonialSlider{
+        width: 95%;
+    }
+}

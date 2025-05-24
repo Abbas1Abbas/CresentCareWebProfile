@@ -1,0 +1,59 @@
+.mainHealthBenefitDiv{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0% auto;
+    margin-top: 70px;
+    max-width: 1800px;
+}
+
+.healthBenefitDiv{
+    width: 100%;
+    height: auto;
+    gap: 10px;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.healthBenefitDiv .healthBenefitHdg{
+    width: 100%;
+    font-weight: 600;
+    font-size: var(--hdg-size);
+    line-height: var(--hdg-size-lineheight);
+    text-align: left;
+    height: auto;
+}
+
+.healthSideBar{
+    width: 10%;
+    height: auto;
+    background-color: var(--background);
+    min-height: 100%;
+}
+
+.healthBenefitDiv{
+    width: 90%;
+    flex: 1;
+    color: var(--primary-color);
+    height: auto;
+    min-height: 100%;
+}
+
+@media only screen and (max-width: 720px) {
+    .healthSideBar{
+        display: none;
+    }
+    .healthBenefitDiv{
+        width: 100%;
+    }
+    .mainHealthBenefitDiv{
+        height: auto;
+        margin-top: 50px;
+    }
+}

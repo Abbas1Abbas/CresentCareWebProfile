@@ -1,34 +1,71 @@
 :root{
-    --primary-color: #ffffff;
-    --secondary-color: #111111;
-    --whitish-color: #f9f9f9;
-    --standard-para: 0.9rem;
-    --standard-subHdg: 1.5rem;
-    --standard-hdg: 1.8rem;
-    --font-poppins: "Poppins", sans-serif;
+  --foreground: #000000;
+  --foreground-2: #000000;
+  --foreground-3: #000000;
+  --background: #ffffff;
+  --primary-color: #352770;
+  --shadow-color: #00000000;
+  --gray-color: #54595F;
+  --box-circle-color: #5a4b96ba;
+  --secondary-color: #f89217;
+  --hdg-size: 2.1rem;
+  --hdg-size-lineheight: 2.5rem;
+  --val-size: 2.7rem;
+  --subHdg-size: 1.2rem;
+  --subHdg-lineheight: 1.5rem;
+  --paragh-size-lineheight: 1.5rem;
+  --paragh-size: 1.1rem;
+  --btn-size: 0.92rem;
+  --linear-bg: linear-gradient(90deg, #8685CF 15.76%, #6962BB 100%);
+  --font-poppins: "Poppins", sans-serif;
 }
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 html{
-    font-size: 16px;
+  font-size: 16px;
 }
 
 body {
-    width: 100%;
-    min-height: 100vh;
-    height: auto;
-    
-    position: relative;
+  overflow-x: hidden;
+  min-height: 100vh;
+  height: auto;
+  width: 100%;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-poppins);
+  position: relative;
+}
 
-    background-color: var(--primary-color);
-    color: var(--secondary-color);
-    font-family: var(--font-poppins);
-    font-size: 1rem;
-    
-    overflow-x: hidden;
+@media only screen and (max-width: 1080px) {
+    html{
+      font-size: 15px;
+    }
+}
+
+@media only screen and (max-width: 880px) {
+    html{
+      font-size: 15px;
+    }
+}
+
+@media only screen and (max-width: 720px) {
+    html{
+      font-size: 14px;
+    }
+}
+
+@media only screen and (max-width: 450px) {
+    html{
+      font-size: 12px;
+    }
+}
+@media only screen and (max-width: 400px) {
+    html{
+      font-size: 11px;
+    }
 }

@@ -1,0 +1,112 @@
+.healthDiv{
+    width: 100%;
+    height: auto;
+    display: flex;
+    max-width: 1200px;
+    margin: 0% auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.healthConcernTextDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.paraHealthDiv{
+    color: var(--foreground);
+    line-height: var(--paragh-size-lineheight);
+    font-size: var(--paragh-size);
+}
+
+.hdgHealthDiv{
+    text-transform: capitalize;
+    font-size: var(--hdg-size);
+    font-weight: 600;
+    color: var(--primary-color);
+    line-height: var(--hdg-size-lineheight);
+}
+
+.mainHealthDiv{
+    width: 95%;
+    margin: 0% auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrowDiv{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    margin-top: 7%;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.arrowDiv > svg{
+    color: var(--primary-color);
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.healthConcernDiv{
+    width: 80%;
+    display: flex;
+    height: 100%;
+    flex-direction: row;
+    gap: 20px;
+    position: relative;
+    white-space: nowrap;
+    flex-wrap: nowrap;
+    margin: 0px auto;
+    margin-top: 30px;
+    overflow: scroll hidden;
+    scrollbar-width: 0px;
+}
+.healthConcernDiv::-webkit-scrollbar{
+    display: none;
+}
+.healthConcernCard{
+    width: calc(((100% - 40px) / 3));
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: var(--subHdg-size);
+    overflow: hidden;
+}
+.healthConcernCard > img{
+    width: 100%;
+    height: auto;
+}
+
+@media only screen and (max-width: 920px) {
+    .healthConcernCard{
+        width: calc(((100% - 20px) / 2));
+    }
+}
+@media only screen and (max-width: 500px) {
+    .healthConcernCard{
+        width: calc(((90%) / 1));
+    }
+    .arrowDiv{
+        display: none;
+    }
+    .healthConcernDiv{
+        width: 85%;
+    }
+}
